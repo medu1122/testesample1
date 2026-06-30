@@ -1,0 +1,543 @@
+/* ========================================
+   RESET CSS
+   ======================================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  width: 100%;
+  overflow-x: hidden;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+/* ========================================
+   CSS VARIABLES
+   ======================================== */
+:root {
+  --color-border-red: #ff0000;
+  --color-border-blue: #0066ff;
+  --color-border-green: #00ff00;
+  --color-border-yellow: #ffff00;
+
+  /* Header Hero / Top */
+  --top-bg: #071C1F;
+  --top-icon-color: #FF5A3C;
+  --top-text-color: #FFFFFF;
+  --top-twitter-color: #FF5A3C;
+
+  /* Scale factor: giam 30%, tang them 20% cho group & content */
+  --scale: 0.7;
+  --scale-group: calc(var(--scale) * 1.2);
+  --scale-content: calc(var(--scale) * 1.2);
+}
+
+/* ========================================
+   GLOBAL - FRAMEWORK SKELETON (Figma -> CSS)
+   Border đỏ cho group lớn, border xanh dương cho group con
+   ======================================== */
+
+/* ========================================
+   HEADER HERO
+   Figma: 1920 x 997.66 (giam 30% → 698.36)
+   ======================================== */
+.header-hero {
+  width: 100%;
+  border: 2px solid var(--color-border-red);
+  position: relative;
+}
+
+.header-hero__top {
+  width: 100vw;
+  position: relative;
+  left: 50%;
+  right: 50%;
+  margin-left: -50vw;
+  margin-right: -50vw;
+  height: calc(48px * var(--scale));
+  background-color: var(--top-bg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.header-hero__top-inner {
+  width: 100%;
+  max-width: calc(1428.27px * var(--scale-group));
+  height: calc(21px * var(--scale-content));
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 calc(15px * var(--scale-content));
+}
+
+.header-hero__top-info {
+  display: flex;
+  align-items: center;
+  gap: calc(30px * var(--scale-content));
+}
+
+.header-hero__top-item {
+  display: flex;
+  align-items: center;
+  gap: calc(6px * var(--scale-content));
+}
+
+.header-hero__top-icon {
+  font-size: calc(14px * var(--scale-content));
+  color: var(--top-icon-color);
+  line-height: 1;
+}
+
+.header-hero__top-text {
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+  font-size: calc(14px * var(--scale-content));
+  color: var(--top-text-color);
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.header-hero__top-social {
+  display: flex;
+  align-items: center;
+  gap: calc(14px * var(--scale-content));
+}
+
+.header-hero__top-social-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(14px * var(--scale-content));
+  color: var(--top-text-color);
+  text-decoration: none;
+  line-height: 1;
+  transition: color 0.2s ease;
+}
+
+.header-hero__top-social-link:hover {
+  color: var(--top-icon-color);
+}
+
+.header-hero__top-social-link--twitter {
+  color: var(--top-twitter-color);
+}
+
+.header-hero__top-social-link--twitter:hover {
+  color: var(--top-text-color);
+}
+
+/* ========================================
+   HEADER HERO - NAVBAR
+   Figma: 1470.099 x 54.612 (tang 20% → 1764.12 x 65.53)
+   Group con ben trong: dai hon top-inner 10% → thu hep 5% → tiep 5% → giu 1191.09px
+   Height giam 8% → 65.53 x 0.92 = 60.29px
+   ======================================== */
+.header-hero__navbar {
+  width: 100%;
+  max-width: calc(1470.0994873046875px * 1.2);
+  height: 60.29px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.header-hero__navbar-inner {
+  width: 100%;
+  max-width: calc(1428.27px * var(--scale-group) * 1.1 * 0.95 * 0.95);
+  height: 45.29px;
+  margin: 0 auto;
+}
+
+.header-hero__content {
+  width: 100%;
+  height: 849px;
+  border: 1px solid var(--color-border-blue);
+}
+
+/* ========================================
+   COMMERCIAL REAL ESTATE
+   Figma: 1170 x 582.33 (centered)
+   Gap: 1118 - (48 + 997.66) ≈ 72 → dùng padding khoảng giữa
+   ======================================== */
+.commercial-commercial {
+  width: 100%;
+  padding: 120px 0;
+  border: 2px solid var(--color-border-red);
+}
+
+.commercial-commercial__inner {
+  width: 100%;
+  max-width: 1170px;
+  height: 582.33px;
+  margin: 0 auto;
+  border: 1px solid var(--color-border-blue);
+}
+
+/* ========================================
+   DREAM LIVING SPACE
+   Figma: 1194.76 x 669.69 (centered)
+   Gap: 1820 - (1118 + 582.33) ≈ 120
+   ======================================== */
+.dream-living {
+  width: 100%;
+  padding: 120px 0;
+  border: 2px solid var(--color-border-red);
+}
+
+.dream-living__inner {
+  width: 100%;
+  max-width: 1194.76px;
+  height: 669.69px;
+  margin: 0 auto;
+  border: 1px solid var(--color-border-blue);
+}
+
+/* ========================================
+   ABOUT HOME
+   Figma: 1209.67 x 573.58 (centered)
+   Gap: 2610 - (1820 + 669.69) ≈ 120
+   ======================================== */
+.about-home {
+  width: 100%;
+  padding: 120px 0;
+  border: 2px solid var(--color-border-red);
+}
+
+.about-home__inner {
+  width: 100%;
+  max-width: 1209.67px;
+  height: 573.58px;
+  margin: 0 auto;
+  border: 1px solid var(--color-border-blue);
+}
+
+/* ========================================
+   SERVICES
+   Figma: 1929.48 x 1119.3 (full background)
+   Gap: 3303 - (2610 + 573.58) ≈ 120
+   ======================================== */
+.services {
+  width: 100%;
+  min-height: 1119.3px;
+  padding: 120px 0;
+  border: 2px solid var(--color-border-red);
+}
+
+.services__inner {
+  width: 100%;
+  max-width: 1929.48px;
+  height: 1119.3px;
+  margin: 0 auto;
+  border: 1px solid var(--color-border-blue);
+}
+
+/* ========================================
+   PROPERTY HOUSY REAL ESTATE WEBSITE
+   Figma: 1172.67 x 700 (centered)
+   Gap: 4542 - (3303 + 1119.3) ≈ 120
+   ======================================== */
+.property {
+  width: 100%;
+  padding: 120px 0;
+  border: 2px solid var(--color-border-red);
+}
+
+.property__inner {
+  width: 100%;
+  max-width: 1172.67px;
+  height: 700px;
+  margin: 0 auto;
+  border: 1px solid var(--color-border-blue);
+}
+
+/* ========================================
+   UNIT NO. 9A
+   Figma: 1920 x 509.32 (full background)
+   Gap: 5361 - (4542 + 700) ≈ 119
+   ======================================== */
+.unit-9a {
+  width: 100%;
+  min-height: 509.32px;
+  padding: 120px 0;
+  border: 2px solid var(--color-border-red);
+}
+
+.unit-9a__inner {
+  width: 100%;
+  max-width: 1920px;
+  height: 509.32px;
+  margin: 0 auto;
+  border: 1px solid var(--color-border-blue);
+}
+
+/* ========================================
+   TESTIMONIAL
+   Figma: 1440 x 850 (centered)
+   Gap: 5867 - (5361 + 509.32) ≈ -3 → dùng padding 120
+   ======================================== */
+.testimonial {
+  width: 100%;
+  padding: 120px 0;
+  border: 2px solid var(--color-border-red);
+}
+
+.testimonial__inner {
+  width: 100%;
+  max-width: 1440px;
+  height: 850px;
+  margin: 0 auto;
+  border: 1px solid var(--color-border-blue);
+}
+
+/* ========================================
+   CTA - RENTING REAL ESTATE LANDING PAGE
+   Figma: 1440 x 650 (centered)
+   Gap: 6759 - (5867 + 850) ≈ 42
+   ======================================== */
+.cta-section {
+  width: 100%;
+  padding: 120px 0;
+  border: 2px solid var(--color-border-red);
+}
+
+.cta-section__inner {
+  width: 100%;
+  max-width: 1440px;
+  height: 650px;
+  margin: 0 auto;
+  border: 1px solid var(--color-border-blue);
+}
+
+/* ========================================
+   BLOG HOUSY REAL ESTATE WEBSITE
+   Figma: 1170 x 824 (centered)
+   Gap: 7470 - (6759 + 650) ≈ 61
+   ======================================== */
+.blog {
+  width: 100%;
+  padding: 120px 0;
+  border: 2px solid var(--color-border-red);
+}
+
+.blog__inner {
+  width: 100%;
+  max-width: 1170px;
+  height: 824px;
+  margin: 0 auto;
+  border: 1px solid var(--color-border-blue);
+}
+
+/* ========================================
+   CONTACT WITH US
+   Figma: 1168.49 x 801.31 (centered)
+   Gap: 8414 - (7470 + 824) ≈ 120
+   border-radius: 8px
+   ======================================== */
+.contact {
+  width: 100%;
+  padding: 120px 0;
+  border: 2px solid var(--color-border-red);
+}
+
+.contact__inner {
+  width: 100%;
+  max-width: 1168.49px;
+  height: 801.31px;
+  margin: 0 auto;
+  border: 1px solid var(--color-border-blue);
+  border-radius: 8px;
+}
+
+/* ========================================
+   FOOTER
+   Figma: 1920 x 502 (full background)
+   Gap: 9348 - (8414 + 801.31) ≈ 132
+   ======================================== */
+.footer {
+  width: 100%;
+  min-height: 502px;
+  padding: 120px 0;
+  border: 2px solid var(--color-border-red);
+}
+
+.footer__inner {
+  width: 100%;
+  max-width: 1920px;
+  height: 502px;
+  margin: 0 auto;
+  border: 1px solid var(--color-border-blue);
+}
+
+/* ========================================
+   RESPONSIVE - SMARTPHONE (max-width: 768px)
+   Mobile-first: các section giữ tỉ lệ, scale xuống
+   ======================================== */
+@media (max-width: 768px) {
+
+  /* Header Hero - Mobile: revert scale ve 1 de hien thi ro tren mobile */
+  :root {
+    --scale: 1;
+    --scale-group: 1;
+    --scale-content: 1;
+  }
+
+  /* Header Hero */
+  .header-hero {
+    min-height: auto;
+  }
+
+  .header-hero__top {
+    height: 48px;
+  }
+
+  .header-hero__top-inner {
+    max-width: 100%;
+    height: 48px;
+    padding: 0 15px;
+  }
+
+  .header-hero__top-info {
+    gap: 12px;
+  }
+
+  .header-hero__top-item:last-child {
+    display: none;
+  }
+
+  .header-hero__top-text {
+    font-size: 12px;
+  }
+
+  .header-hero__top-social {
+    gap: 10px;
+  }
+
+  .header-hero__navbar {
+    max-width: 100%;
+    height: 3.24px;
+    margin: 0;
+    border: 3px solid var(--color-border-green);
+  }
+
+  .header-hero__navbar-inner {
+    max-width: 100%;
+    height: 30.24px;
+    border: 3px solid var(--color-border-yellow);
+  }
+
+  .header-hero__content {
+    height: 500px;
+  }
+
+  /* Commercial Real Estate */
+  .commercial-commercial {
+    padding: 60px 15px;
+  }
+
+  .commercial-commercial__inner {
+    height: 400px;
+  }
+
+  /* Dream Living Space */
+  .dream-living {
+    padding: 60px 15px;
+  }
+
+  .dream-living__inner {
+    height: 450px;
+  }
+
+  /* About Home */
+  .about-home {
+    padding: 60px 15px;
+  }
+
+  .about-home__inner {
+    height: 400px;
+  }
+
+  /* Services */
+  .services {
+    min-height: auto;
+    padding: 60px 15px;
+  }
+
+  .services__inner {
+    height: 700px;
+  }
+
+  /* Property */
+  .property {
+    padding: 60px 15px;
+  }
+
+  .property__inner {
+    height: 500px;
+  }
+
+  /* Unit 9A */
+  .unit-9a {
+    min-height: auto;
+    padding: 60px 15px;
+  }
+
+  .unit-9a__inner {
+    height: 350px;
+  }
+
+  /* Testimonial */
+  .testimonial {
+    padding: 60px 15px;
+  }
+
+  .testimonial__inner {
+    height: 550px;
+  }
+
+  /* CTA */
+  .cta-section {
+    padding: 60px 15px;
+  }
+
+  .cta-section__inner {
+    height: 450px;
+  }
+
+  /* Blog */
+  .blog {
+    padding: 60px 15px;
+  }
+
+  .blog__inner {
+    height: 600px;
+  }
+
+  /* Contact */
+  .contact {
+    padding: 60px 15px;
+  }
+
+  .contact__inner {
+    height: 600px;
+  }
+
+  /* Footer */
+  .footer {
+    min-height: auto;
+    padding: 60px 15px;
+  }
+
+  .footer__inner {
+    height: 400px;
+  }
+}

@@ -1,0 +1,10 @@
+# Cursor rules - KHÔNG push lên git vì chứa config cá nhân
+.cursor/rules/
+
+# Editor files
+.DS_Store
+*.swp
+*.swo
+
+# OS files
+Thumbs.db
