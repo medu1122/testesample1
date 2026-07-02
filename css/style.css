@@ -1,6 +1,4 @@
-/* ========================================
-   RESET CSS
-   ======================================== */
+
 * {
   margin: 0;
   padding: 0;
@@ -18,38 +16,25 @@ img {
   display: block;
 }
 
-/* ========================================
-   CSS VARIABLES
-   ======================================== */
 :root {
   --color-border-red: #ff0000;
   --color-border-blue: #0066ff;
   --color-border-green: #00ff00;
   --color-border-yellow: #ffff00;
 
-  /* Header Hero / Top */
+  
   --top-bg: #071C1F;
   --top-icon-color: #FF5A3C;
   --top-text-color: #FFFFFF;
   --top-twitter-color: #FF5A3C;
 
-  /* Scale factor: giam 30%, tang them 20% cho group & content → 0.7 de fit navbar zoom 1.5 */
+  
   --scale: 0.7;
   --scale-group: calc(var(--scale) * 1.2);
   --scale-content: 0.7;
-  /* Topbar text: fix font-size rieng de khong bi nho qua tren desktop */
   --top-font-size: 14px;
 }
 
-/* ========================================
-   GLOBAL - FRAMEWORK SKELETON (Figma -> CSS)
-   Border đỏ cho group lớn, border xanh dương cho group con
-   ======================================== */
-
-/* ========================================
-   HEADER HERO
-   Figma: 1920 x 997.66 (giam 30% → 698.36)
-   ======================================== */
 .header-hero {
   width: 100%;
   position: relative;
@@ -136,12 +121,6 @@ img {
   color: var(--top-text-color);
 }
 
-/* ========================================
-   HEADER HERO - NAVBAR
-   Figma: 1470.099 x 54.612 (tang 20% → 1764.12 x 65.53)
-   Group con ben trong: dai hon top-inner 10% → thu hep 5% → tiep 5% → giu 1191.09px
-   Height giam 8% → 65.53 x 0.92 = 60.29px
-   ======================================== */
 .header-hero__navbar {
   width: 100%;
   max-width: calc(1470px * 1.2);
@@ -165,7 +144,6 @@ img {
   align-items: center;
 }
 
-/* --- Logo --- */
 .header-hero__navbar-logo {
   display: inline-flex;
   align-items: center;
@@ -179,7 +157,6 @@ img {
   display: block;
 }
 
-/* --- Nav --- */
 .header-hero__navbar-nav {
   display: flex;
   align-items: center;
@@ -221,7 +198,6 @@ img {
   background-color: #FF5A3C;
 }
 
-/* --- Button Sign Up --- */
 .header-hero__navbar-btn {
   font-family: "Nunito", sans-serif;
   font-weight: 600;
@@ -240,10 +216,6 @@ img {
   background-color: #e04d32;
 }
 
-/* ========================================
-   HEADER HERO - CONTENT + DESCRIPTION GROUP
-   Figma: 1920 x 849
-   ======================================== */
 .header-hero__content {
   width: 100%;
   min-height: 670px;
@@ -257,12 +229,8 @@ img {
   gap: 20px;
 }
 
-/* ========================================
-   GROUP: DESCRIPTION (bên trái)
-   Dùng CSS variables để điều chỉnh vị trí dễ dàng
-   ======================================== */
 .header-hero__description {
-  /* --- CSS Variables: điều chỉnh vị trí group --- */
+  
   --hh-desc-top: 45px;
   --hh-desc-left: 225px;
   --hh-desc-z: 10;
@@ -298,13 +266,6 @@ img {
   margin-bottom: 42px;
 }
 
-/* ========================================
-   ITEM 2: TITLE
-   Figma specs:
-   width: 575px, height: 222px
-   font: Poppins 700, 64px, line-height: 74px
-   letter-spacing: -0.015em, color: #071C1F
-   ======================================== */
 .header-hero__description-title {
   font-family: 'Poppins', sans-serif;
   font-style: normal;
@@ -321,13 +282,6 @@ img {
   margin-bottom: 4px;
 }
 
-/* ========================================
-   ITEM 3: DESCRIPTION TEXT
-   Figma specs:
-   width: 443px, height: 56px
-   font: Nunito 400, 18px, line-height: 28px
-   letter-spacing: -0.01em, color: #9EABB2
-   ======================================== */
 .header-hero__description-text {
   font-family: 'Nunito', sans-serif;
   font-style: normal;
@@ -344,12 +298,6 @@ img {
   margin-bottom: 42px;
 }
 
-/* ========================================
-   ITEM 4: BUTTON
-   Figma specs:
-   width: 210px, height: 58px
-   background: #FF5A3C, border-radius: 10px
-   ======================================== */
 .header-hero__description-btn {
   width: 160px;
   height: auto;
@@ -363,22 +311,12 @@ img {
   transform: translateY(-2px);
 }
 
-/* ========================================
-   ITEM 5: SVG IMAGE BOX 418x80
-   Figma specs:
-   width: 418px, height: 80px
-   viewBox: 0 0 418 80
-   ======================================== */
 .header-hero__description-imagebox {
   width: 400px;
   height: 80px;
   display: block;
 }
 
-/* ========================================
-   RESPONSIVE: HEADER HERO DESCRIPTION
-   Smartphone breakpoint: max-width: 768px
-   ======================================== */
 @media (max-width: 768px) {
   .header-hero__description {
     --hh-desc-top: 20px;
@@ -418,9 +356,6 @@ img {
   }
 }
 
-/* ========================================
-   GROUP: SVG (bên phải)
-   ======================================== */
 .header-hero__group {
   width: 100%;
   max-width: 740px;
@@ -439,11 +374,6 @@ img {
   display: block;
 }
 
-/* ========================================
-   COMMERCIAL REAL ESTATE
-   Figma: 1170 x 582.33 (centered)
-   Skeleton (chưa có nội dung): Title + Desc + 3 ô vuông trong contant-box
-   ======================================== */
 .commercial-commercial {
   width: 100%;
   padding: 120px 0;
@@ -456,17 +386,13 @@ img {
   margin: 0 auto;
 }
 
-/* ========================================
-   === CONFIG: TITLE ===
-   Width, height, margin-top, margin-bottom đều tự chỉnh tại đây
-   ======================================== */
 .commercial-commercial__title {
-  /* === CONFIG === */
+  
   display: block;
   width: 100%;
-  max-width: 500px;          /* === CONFIG: chỉnh chiều rộng === */
-  margin: 0 auto 16px;   /* === CONFIG: margin trên/dưới, tự chỉnh === */
-  /* ======================================== */
+  max-width: 500px;          
+  margin: 0 auto 16px;   
+  
   font-family: "Nunito", sans-serif;
   font-size: 32px;
   font-weight: 500;
@@ -476,16 +402,13 @@ img {
   box-sizing: border-box;
 }
 
-/* ========================================
-   === CONFIG: DESC ===
-   ======================================== */
 .commercial-commercial__desc {
-  /* === CONFIG === */
+  
   display: block;
   width: 100%;
-  max-width: 500px;          /* === CONFIG: chỉnh chiều rộng === */
-  margin: 0 auto 40px;   /* === CONFIG: margin trên/dưới, tự chỉnh === */
-  /* ======================================== */
+  max-width: 500px;          
+  margin: 0 auto 40px;   
+  
   font-family: "Nunito", sans-serif;
   font-size: 16px;
   font-weight: 400;
@@ -495,12 +418,8 @@ img {
   box-sizing: border-box;
 }
 
-/* ========================================
-   === CONFIG: CONTANT BOX ===
-   Container chứa 3 ô vuông nằm ngang, gap bằng nhau
-   ======================================== */
 .commercial-commercial__contant-box {
-  /* === CONFIG === */
+  
   display: flex;
   flex-direction: row;
   justify-content: center;
@@ -510,17 +429,16 @@ img {
   height: auto;
   margin: 0 auto;
   flex-wrap: wrap;
-  /* ======================================== */
+  
 }
 
-/* Item trong contant-box: hình vuông, có border-radius, chứa icon + title + desc */
 .commercial-commercial__contant-box-item {
-  /* === CONFIG === */
+  
   width: 260px;
   max-width: 100%;
   min-height: 260px;
   border-radius: 16px;
-  /* ======================================== */
+  
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -531,9 +449,8 @@ img {
   flex: 1;
 }
 
-/* --- Icon trong box --- */
 .commercial-commercial__contant-box-icon {
-  /* === CONFIG: chỉnh kích thước icon === */
+  
   width: 60px;
   height: 60px;
   object-fit: contain;
@@ -542,9 +459,8 @@ img {
   flex-shrink: 0;
 }
 
-/* --- Title trong box --- */
 .commercial-commercial__contant-box-title {
-  /* === CONFIG === */
+  
   font-family: "Nunito", sans-serif;
   font-size: 18px;
   font-weight: 600;
@@ -553,9 +469,8 @@ img {
   margin-bottom: 8px;
 }
 
-/* --- Desc trong box --- */
 .commercial-commercial__contant-box-desc {
-  /* === CONFIG === */
+  
   font-family: "Nunito", sans-serif;
   font-size: 14px;
   font-weight: 400;
@@ -563,16 +478,14 @@ img {
   line-height: 1.5;
 }
 
-/* --- Box 1 & 3: nền trắng --- */
 .commercial-commercial__contant-box-item--white {
   background-color: #FFFFFF;
   box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
 }
 
-/* --- Box 2: nền đỏ FF5A3C, chữ trắng, nội dung đẩy lên trên --- */
 .commercial-commercial__contant-box-item--accent {
   background-color: #FF5A3C;
-  padding-top: 16px;  /* nhỏ hơn box 1&3 (24px) → nội dung bị đẩy lên trên */
+  padding-top: 16px;  
 }
 
 .commercial-commercial__contant-box-item--accent .commercial-commercial__contant-box-title {
@@ -583,11 +496,6 @@ img {
   color: rgba(255, 255, 255, 0.85);
 }
 
-/* ========================================
-   DREAM LIVING SPACE
-   Figma: 1194.76 x 669.69 (centered)
-   Border bao ngoài + 2 cột: Left (hình chữ nhật layer + 5 Star) | Right (Title/Desc/3 group)
-   ======================================== */
 .dream-living {
   width: 100%;
   padding: 120px 0;
@@ -600,65 +508,59 @@ img {
   margin: 0 auto;
 }
 
-/* --- Border tổng bao ngoài - mọi content gói gọn trong border này --- */
 .dream-living__wrap {
-  /* === CONFIG: kích thước & vị trí border tổng === */
+  
   width: 100%;
   min-height: 600px;
-  border-radius: 0;  /* không bo góc */
+  border-radius: 0;  
   padding: 40px;
   box-sizing: border-box;
   display: flex;
   flex-direction: row;
   align-items: flex-start;
-  gap: 40px;  /* === CONFIG: khoảng cách giữa cột trái và phải === */
+  gap: 40px;  
 }
 
-/* ========================================
-   LEFT: 2 hình chữ nhật layer + 1 group 5 Star Rating
-   ======================================== */
 .dream-living__left {
-  /* === CONFIG: kích thước cột trái === */
+  
   position: relative;
-  width: 480px;       /* === CONFIG: chiều rộng cột trái === */
-  height: 520px;      /* === CONFIG: chiều cao cột trái === */
+  width: 480px;       
+  height: 520px;      
   flex-shrink: 0;
 }
 
-/* Tấm hình chữ nhật - 2 layer chồng nhau, cùng màu #C4C4C4 */
 .dream-living__rect {
   position: absolute;
   background-color: #C4C4C4;
-  border-radius: 0;  /* không bo góc */
+  border-radius: 0;  
 }
 
 .dream-living__rect--back {
-  /* === CONFIG: vị trí & kích thước tấm dưới (layer 1) === */
+  
   top: 100px;
   left: -20px;
-  width: 320px;     /* === CONFIG === */
-  height: 440px;    /* === CONFIG === */
+  width: 320px;     
+  height: 440px;    
 }
 
 .dream-living__rect--front {
-  /* === CONFIG: vị trí & kích thước tấm trên (layer 2) === */
+  
   top: 10px;
   left: 80px;
-  width: 320px;     /* === CONFIG === */
-  height: 440px;    /* === CONFIG === */
+  width: 320px;     
+  height: 440px;    
   z-index: 1;
 }
 
-/* Group vuông đậm: background #071C1F, ngôi sao #FF5A3C, text trắng */
 .dream-living__rating {
-  /* === CONFIG: kích thước & vị trí group rating === */
+  
   position: absolute;
   bottom: 420px;
   right: 40px;
-  width: 100px;       /* === CONFIG === */
-  height: 100px;      /* === CONFIG === */
+  width: 100px;       
+  height: 100px;      
   background-color: #071C1F;
-  border-radius: 0;  /* không bo góc */
+  border-radius: 0;  
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -682,12 +584,9 @@ img {
   text-align: center;
 }
 
-/* ========================================
-   RIGHT: Title + Desc + 3 group con (icon trái, text phải)
-   ======================================== */
 .dream-living__right {
-  /* === CONFIG: kích thước cột phải === */
-  flex: 1;            /* chiếm phần còn lại của border bao */
+  
+  flex: 1;            
   display: flex;
   flex-direction: column;
   align-items: flex-start;
@@ -695,9 +594,8 @@ img {
   min-width: 0;
 }
 
-/* Title to */
 .dream-living__title {
-  /* === CONFIG === */
+  
   font-family: "Nunito", sans-serif;
   font-size: 32px;
   font-weight: 700;
@@ -706,9 +604,8 @@ img {
   margin: 0;
 }
 
-/* Desc dưới title */
 .dream-living__desc {
-  /* === CONFIG === */
+  
   font-family: "Nunito", sans-serif;
   font-size: 14px;
   font-weight: 400;
@@ -717,27 +614,25 @@ img {
   margin: 0;
 }
 
-/* --- 3 group con: icon trái, title + desc phải --- */
 .dream-living__item {
-  /* === CONFIG: kích thước mỗi group === */
+  
   width: 100%;
   display: flex;
   flex-direction: row;
-  align-items: center;     /* icon nằm cạnh title, không cao hơn title */
+  align-items: center;     
   gap: 16px;
   padding: 16px;
-  border-radius: 0;  /* không bo góc */
+  border-radius: 0;  
   box-sizing: border-box;
 }
 
-/* Group 2: nền sáng hơn bình thường */
 .dream-living__item--highlight {
   background-color: #ffffff;
   border: 1px solid #E0E0E0;
 }
 
 .dream-living__item-icon {
-  /* === CONFIG: kích thước icon === */
+  
   width: 48px;
   height: 48px;
   object-fit: contain;
@@ -771,11 +666,6 @@ img {
   margin: 0;
 }
 
-/* ========================================
-   ABOUT HOME
-   Figma: 1209.67 x 573.58 (centered)
-   Border bao ngoài | Left: logo + title + desc + list 5 items + header-hero__image-box copy | Right: 3 hình chữ nhật ghép vuông lớn
-   ======================================== */
 .about-home {
   width: 100%;
   padding: 0px 0;
@@ -788,26 +678,22 @@ img {
   margin: 0 auto;
 }
 
-/* --- Border tổng bao ngoài - mọi content gói gọn trong border này --- */
 .about-home__wrap {
-  /* === CONFIG: kích thước border tổng === */
+  
   width: 100%;
   min-height: 520px;
-  border-radius: 0;  /* không bo góc */
+  border-radius: 0;  
   padding: 40px;
   box-sizing: border-box;
   display: flex;
   flex-direction: row;
   align-items: flex-start;
-  gap: 10px;  /* === CONFIG: khoảng cách giữa left và right === */
+  gap: 10px;  
 }
 
-/* ========================================
-   LEFT: logo + title + desc + list 5 items + image-box copy
-   ======================================== */
 .about-home__left {
-  /* === CONFIG: kích thước cột trái === */
-  flex: 1;          /* chiếm phần còn lại */
+  
+  flex: 1;          
   display: flex;
   flex-direction: column;
   align-items: flex-start;
@@ -815,18 +701,16 @@ img {
   min-width: 0;
 }
 
-/* Logo góc trái */
 .about-home__logo {
-  /* === CONFIG: kích thước logo === */
+  
   width: 100px;
   height: 20px;
   object-fit: contain;
   display: block;
 }
 
-/* Title lớn */
 .about-home__title {
-  /* === CONFIG === */
+  
   font-family: "Nunito", sans-serif;
   font-size: 32px;
   font-weight: 700;
@@ -835,9 +719,8 @@ img {
   margin: 0;
 }
 
-/* Desc */
 .about-home__desc {
-  /* === CONFIG === */
+  
   font-family: "Nunito", sans-serif;
   font-size: 12px;
   font-weight: 400;
@@ -846,16 +729,15 @@ img {
   margin: 0;
   max-width: 380px;
   width: 100%;
-            /* === CONFIG: giới hạn chiều dài để xuống dòng đẹp === */
+            
 }
 
-/* --- Group list 5 items: ô vuông #FF5A3C + text #899AA2 --- */
 .about-home__list {
-  /* === CONFIG: chiều rộng group list === */
+  
   width: 100%;
   display: flex;
   flex-direction: column;
-  gap: 12px;       /* === CONFIG: khoảng cách giữa các item === */
+  gap: 12px;       
   margin: 8px 0;
   padding: 0;
   list-style: none;
@@ -865,12 +747,11 @@ img {
   display: flex;
   flex-direction: row;
   align-items: center;
-  gap: 12px;       /* === CONFIG: khoảng cách giữa mark và text === */
+  gap: 12px;       
 }
 
-/* Ô vuông gạch đầu dòng */
 .about-home__list-mark {
-  /* === CONFIG: kích thước ô vuông === */
+  
   width: 12px;
   height: 12px;
   background-color: #FF5A3C;
@@ -886,15 +767,10 @@ img {
   line-height: 1.4;
 }
 
-/* ========================================
-   RIGHT: 3 hình chữ nhật #C4C4C4 ghép thành hình vuông lớn
-   Cấu trúc: 1 tấm to trái + 2 tấm nhỏ phải xếp dọc
-   Gom cả 3 hình vào 1 khối (position: relative) - đổi số bên dưới để di chuyển / scale
-   ======================================== */
 .about-home__right {
-  /* === CONFIG: dịch trái & phóng to khối vuông bên phải === */
+  
   position: relative;
-  width: 420px;                /* === CONFIG: kích thước cạnh hình vuông lớn === */
+  width: 420px;                
   height: 420px;
   flex-shrink: 0;
 }
@@ -905,7 +781,6 @@ img {
   border-radius: 0;
 }
 
-/* Tấm to bên trái: rộng 205, cao 420 (size 420 - gap 10 = 410, chia 2 = 205) */
 .about-home__rect--big {
   top: 0;
   left: 0;
@@ -913,74 +788,52 @@ img {
   height: 420px;
 }
 
-/* 2 tấm nhỏ bên phải: rộng 205, cao 205 */
 .about-home__rect--small {
   width: 205px;
   height: 205px;
 }
 
-/* Tấm nhỏ phía trên */
 .about-home__rect--top {
   top: 0;
   right: 0;
 }
 
-/* Tấm nhỏ phía dưới */
 .about-home__rect--bottom {
   bottom: 0;
   right: 0;
 }
 
-/* ========================================
-   Override cho header-hero__image-box khi nằm trong About Home
-   (file gốc dùng position absolute theo header-hero, cần reset để nó chảy bình thường trong about-home__left)
-   ======================================== */
 .about-home__left .header-hero__image-box {
-  position: static;        /* bỏ absolute của header-hero gốc */
+  position: static;        
   top: auto;
   left: auto;
   margin-left: 0;
-  width: 100%;             /* full width cột trái */
+  width: 100%;             
   height: auto;
   min-height: 100px;
 }
 
-/* Trong About Home: House 1 TO → House 2 VỪA → House 3 NHỎ (progressive, không đều nhau) */
 .about-home__left .header-hero__houses .header-hero__house:nth-child(1) {
-  width: 140px;            /* House 1 - to */
+  width: 140px;            
   height: 110px;
 }
 
 .about-home__left .header-hero__houses .header-hero__house:nth-child(2) {
-  width: 95px;             /* House 2 - vừa */
+  width: 95px;             
   height: 80px;
 }
 
 .about-home__left .header-hero__houses .header-hero__house:nth-child(3) {
-  width: 60px;             /* House 3 - nhỏ */
+  width: 60px;             
   height: 55px;
 }
 
-/* Trong About Home: Vector (slider-bar active) chuyển từ đen sang #FF5A3C */
 .about-home__left .header-hero__slider-bar--active {
   background-color: #FF5A3C;
 }
 
-/* ========================================
-   SERVICES
-   Figma: 1929.48 x 1119.3 (full background)
-   Gap: 3303 - (2610 + 573.58) ≈ 120
-   ======================================== */
-/* ========================================
-   SERVICES
-   Figma: 1929.48 x 1119.3
-   - Background #F2F6F7
-   - Center top: title + desc
-   - Group box 6 items (3 cột x 2 hàng), bo góc, nền trắng
-   - Mỗi item: icon-wrap + title + desc + link
-   ======================================== */
 .services {
-  /* === CONFIG: section lớn Services === */
+  
   --services-bg: #F2F6F7;
   --services-padding-y: 120px;
 
@@ -990,8 +843,8 @@ img {
 }
 
 .services__inner {
-  /* === CONFIG: container trong === */
-  --services-max-w: 1170px;       /* === CONFIG: chiều rộng tối đa === */
+  
+  --services-max-w: 1170px;       
 
   width: 100%;
   max-width: var(--services-max-w);
@@ -1001,21 +854,20 @@ img {
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 60px;                      /* === CONFIG: khoảng cách header → box === */
+  gap: 60px;                      
 }
 
-/* --- Header: title + desc căn giữa --- */
 .services__header {
   display: flex;
   flex-direction: column;
   align-items: center;
   text-align: center;
-  gap: 16px;                      /* === CONFIG: gap title → desc === */
-  max-width: 600px;               /* === CONFIG: chiều rộng max header === */
+  gap: 16px;                      
+  max-width: 600px;               
 }
 
 .services__title {
-  /* === CONFIG === */
+  
   font-family: "Nunito", sans-serif;
   font-size: 32px;
   font-weight: 700;
@@ -1025,7 +877,7 @@ img {
 }
 
 .services__desc {
-  /* === CONFIG === */
+  
   font-family: "Nunito", sans-serif;
   font-size: 14px;
   font-weight: 500;
@@ -1034,25 +886,23 @@ img {
   margin: 0;
 }
 
-/* --- Group box 6 items --- */
 .services__box {
-  /* === CONFIG: box chứa 6 item --- */
-  --box-width: 70%;              /* === CONFIG: chiều rộng box === */
-  --box-gap: 15px;                /* === CONFIG: khoảng cách giữa các item === */
+  
+  --box-width: 70%;              
+  --box-gap: 15px;                
 
   width: var(--box-width);
   display: grid;
-  grid-template-columns: repeat(3, 1fr);   /* 3 cột */
+  grid-template-columns: repeat(3, 1fr);   
   gap: var(--box-gap);
 }
 
-/* --- Mỗi item --- */
 .services__item {
-  /* === CONFIG: 1 item con --- */
-  --item-radius: 8px;             /* === CONFIG: bo góc === */
-  --item-padding: 30px;           /* === CONFIG: padding trong === */
-  --item-gap: 19px;               /* === CONFIG: gap giữa icon/title/desc/link === */
-  --item-min-height: 280px;       /* === CONFIG: chiều cao tối thiểu === */
+  
+  --item-radius: 8px;             
+  --item-padding: 30px;           
+  --item-gap: 19px;               
+  --item-min-height: 280px;       
 
   background-color: #FFFFFF;
   border-radius: var(--item-radius);
@@ -1060,23 +910,22 @@ img {
   box-sizing: border-box;
   display: flex;
   flex-direction: column;
-  align-items: center;             /* căn giữa ngang */
-  text-align: center;              /* căn giữa text */
+  align-items: center;             
+  text-align: center;              
   gap: var(--item-gap);
   min-height: var(--item-min-height);
 }
 
-/* --- Icon: ô vuông bo góc + shadow nhẹ --- */
 .services__icon-wrap {
-  /* === CONFIG: ô vuông chứa icon === */
-  --icon-size: 60px;              /* === CONFIG: cạnh ô vuông === */
-  --icon-radius: 8px;             /* === CONFIG: bo góc ô vuông === */
+  
+  --icon-size: 60px;              
+  --icon-radius: 8px;             
 
   width: var(--icon-size);
   height: var(--icon-size);
   background-color: #FFFFFF;
   border-radius: var(--icon-radius);
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);    /* === CONFIG: shadow nhẹ === */
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);    
   display: flex;
   align-items: center;
   justify-content: center;
@@ -1084,14 +933,14 @@ img {
 }
 
 .services__icon {
-  width: 60%;                     /* icon chiếm 60% ô vuông */
+  width: 60%;                     
   height: 60%;
   object-fit: contain;
   display: block;
 }
 
 .services__item-title {
-  /* === CONFIG === */
+  
   font-family: "Nunito", sans-serif;
   font-size: 20px;
   font-weight: 400;
@@ -1101,24 +950,24 @@ img {
 }
 
 .services__item-desc {
-  /* === CONFIG === */
+  
   font-family: "Nunito", sans-serif;
   font-size: 10px;
   font-weight: 400;
   color: #8C8C8C;
   line-height: 1.5;
   margin: 0;
-  flex-grow: 1;                   /* đẩy link xuống đáy */
+  flex-grow: 1;                   
 }
 
 .services__link {
-  /* === CONFIG === */
+  
   font-family: "Nunito", sans-serif;
   font-size: 14px;
   font-weight: 600;
   color: #000000;
   text-decoration: none;
-  margin-top: auto;               /* đẩy xuống đáy item */
+  margin-top: auto;               
   transition: color 0.2s ease;
 }
 
@@ -1126,19 +975,6 @@ img {
   color: #FF5A3C;
 }
 
-/* ========================================
-   PROPERTY HOUSY REAL ESTATE WEBSITE
-   Figma: 1172.67 x 700 (centered)
-   Gap: 4542 - (3303 + 1119.3) ≈ 120
-   ======================================== */
-/* ========================================
-   FEATURED PROPERTY
-   - Header: title + desc trái | tabs Apartment/Vila/Land phải
-   - 3 card #C4C4C4 không bo góc
-   - Mỗi card: sub-trắng góc dưới trái (title + desc có icon gps + price cam)
-   - Card 1 button arrow #FF5A3C trắng; Card 2/3 button #C4C4C4 đen
-   - Button "Explore Property" viền cam căn giữa dưới cùng
-   ======================================== */
 .property {
   width: 100%;
   padding: 60px 0;
@@ -1146,8 +982,8 @@ img {
 }
 
 .property__inner {
-  /* === CONFIG: container trong === */
-  --property-max-w: 850px;       /* === CONFIG: chiều rộng tối đa === */
+  
+  --property-max-w: 850px;       
 
   width: 100%;
   max-width: var(--property-max-w);
@@ -1156,14 +992,13 @@ img {
   box-sizing: border-box;
   display: flex;
   flex-direction: column;
-  gap: 50px;                      /* === CONFIG: khoảng cách giữa header → shows → cta === */
+  gap: 50px;                      
 }
 
-/* --- Header: title+desc trái | tabs phải --- */
 .property__header {
   display: flex;
   flex-direction: row;
-  align-items: flex-end;          /* tabs canh theo đáy desc */
+  align-items: flex-end;          
   justify-content: space-between;
   gap: 30px;
   flex-wrap: wrap;
@@ -1173,11 +1008,11 @@ img {
   display: flex;
   flex-direction: column;
   gap: 12px;
-  max-width: 500px;               /* === CONFIG: chiều rộng max title+desc === */
+  max-width: 500px;               
 }
 
 .property__title {
-  /* === CONFIG === */
+  
   font-family: "Nunito", sans-serif;
   font-size: 26px;
   font-weight: 600;
@@ -1187,7 +1022,7 @@ img {
 }
 
 .property__desc {
-  /* === CONFIG === */
+  
   font-family: "Nunito", sans-serif;
   font-size: 12px;
   font-weight: 400;
@@ -1197,10 +1032,9 @@ img {
   width: 270px;
 }
 
-/* --- Tabs --- */
 .property__tabs {
-  /* === CONFIG: group tabs --- */
-  --tab-gap: 80px;                /* === CONFIG: khoảng cách giữa các tab === */
+  
+  --tab-gap: 80px;                
 
   display: flex;
   flex-direction: row;
@@ -1209,14 +1043,14 @@ img {
 }
 
 .property__tab {
-  /* === CONFIG: 1 tab --- */
+  
   font-family: "Nunito", sans-serif;
-  font-size: 18px;                /* === CONFIG: size chữ tab === */
+  font-size: 18px;                
   font-weight: 400;
   color: #899AA2;
   background: transparent;
   border: none;
-  padding: 0 0 8px 0;             /* chừa chỗ cho gạch dưới */
+  padding: 0 0 8px 0;             
   cursor: pointer;
   position: relative;
   transition: color 0.2s ease;
@@ -1236,15 +1070,14 @@ img {
   left: 0;
   right: 0;
   bottom: 0;
-  height: 2px;                    /* === CONFIG: độ dày gạch dưới === */
+  height: 2px;                    
   background-color: #FF5A3C;
 }
 
-/* --- Showsfeature: 3 card --- */
 .showsfeature {
-  /* === CONFIG: group 3 card --- */
-  --card-gap: 20px;               /* === CONFIG: khoảng cách giữa các card === */
-  --card-height: 260px;           /* === CONFIG: chiều cao mỗi card === */
+  
+  --card-gap: 20px;               
+  --card-height: 260px;           
 
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -1253,7 +1086,7 @@ img {
 }
 
 .property__card {
-  /* === CONFIG: 1 card === */
+  
   background-color: #C4C4C4;
   border-radius: 0;
   height: var(--card-height);
@@ -1262,12 +1095,11 @@ img {
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
 }
 
-/* Sub trắng: chứa info-text trái + arrow phải */
 .property__info {
-  /* === CONFIG: khối info trong card --- */
-  --info-width: 70%;              /* === CONFIG: chiều rộng info === */
-  --info-padding: 16px;           /* === CONFIG: padding info === */
-  --info-offset: 0px;             /* === CONFIG: khoảng cách từ mép trái/dưới === */
+  
+  --info-width: 70%;              
+  --info-padding: 16px;           
+  --info-offset: 0px;             
 
   position: absolute;
   bottom: var(--info-offset);
@@ -1279,7 +1111,7 @@ img {
   display: flex;
   flex-direction: row;
   align-items: center;
-  justify-content: space-between;  /* text trái, arrow phải */
+  justify-content: space-between;  
   gap: 12px;
 }
 
@@ -1292,7 +1124,7 @@ img {
 }
 
 .property__info-title {
-  /* === CONFIG === */
+  
   font-family: "Nunito", sans-serif;
   font-size: 12px;
   font-weight: 700;
@@ -1302,7 +1134,7 @@ img {
 }
 
 .property__info-desc {
-  /* === CONFIG: desc có icon gps đầu dòng --- */
+  
   font-family: "Nunito", sans-serif;
   font-size: 10px;
   font-weight: 400;
@@ -1316,7 +1148,7 @@ img {
 }
 
 .property__gps-icon {
-  /* === CONFIG: icon gps --- */
+  
   width: 14px;
   height: 14px;
   color: #899AA2;
@@ -1324,7 +1156,7 @@ img {
 }
 
 .property__info-price {
-  /* === CONFIG === */
+  
   font-family: "Nunito", sans-serif;
   font-size: 14px;
   font-weight: 700;
@@ -1333,9 +1165,8 @@ img {
   margin: 0;
 }
 
-/* Button mũi tên góc dưới phải (element con của property__card) */
 .property__card-arrow {
-  /* === CONFIG: button mũi tên --- */            /* === CONFIG: kích thước button === */
+              
   
   position: absolute;
   bottom: 0px;
@@ -1365,7 +1196,6 @@ img {
   display: block;
 }
 
-/* --- CTA Explore Property dưới cùng --- */
 .property__cta {
   display: flex;
   justify-content: center;
@@ -1373,7 +1203,7 @@ img {
 }
 
 .property__explore {
-  /* === CONFIG: button Explore --- */
+  
   --explore-padding-y: 18px;
   --explore-padding-x: 36px;
   --explore-border: 1px;
@@ -1394,10 +1224,6 @@ img {
   color: #FFFFFF;
 }
 
-/* ========================================
-   UNIT NO. 9A
-   Figma canvas: 1920 x 509.32
-   ======================================== */
 .unit-9a {
   width: 100%;
   padding: 100px 0 80px;
@@ -1414,7 +1240,6 @@ img {
   overflow: visible;
 }
 
-/* ----- Card trắng ----- */
 .unit-9a__card {
   position: absolute;
   top: 125px;
@@ -1430,7 +1255,6 @@ img {
   align-items: flex-start;
 }
 
-/* ----- Avatar ----- */
 .unit-9a__avatar {
   position: relative;
   width: 50px;
@@ -1448,7 +1272,6 @@ img {
   display: block;
 }
 
-/* Badge icon lòi ra góc dưới-trái avatar */
 .unit-9a__badge {
   position: absolute;
   bottom: 5px;
@@ -1467,7 +1290,6 @@ img {
   display: block;
 }
 
-/* ----- Text block ----- */
 .unit-9a__text {
   display: flex;
   flex-direction: column;
@@ -1533,7 +1355,6 @@ img {
   line-height: 1;
 }
 
-/* ----- Hình tròn cam (lòi 50% xuống dưới inner) ----- */
 .unit-9a__circle {
   position: absolute;
   bottom: -50px;
@@ -1570,10 +1391,6 @@ img {
   margin: 2px 0 0;
 }
 
-/* ========================================
-   TESTIMONIAL
-   Figma: 1440 x 850 (centered)
-   ======================================== */
 .testimonial {
   width: 100%;
   padding: 120px 0;
@@ -1586,7 +1403,6 @@ img {
   margin: 0 auto;
 }
 
-/* ----- Header (title + desc) ----- */
 .testimonial__header {
   text-align: center;
   margin-bottom: 60px;
@@ -1612,7 +1428,6 @@ img {
   width: 400px;
 }
 
-/* ----- Header (title + desc) ----- */
 .testimonial__header {
   text-align: center;
   margin-bottom: 60px;
@@ -1639,7 +1454,6 @@ img {
   letter-spacing: 0.2px;
 }
 
-/* ----- Row: arrow trái | content | arrow phải ----- */
 .testimonial__row {
   display: flex;
   flex-direction: row;
@@ -1649,7 +1463,6 @@ img {
   padding-top: 20px;
 }
 
-/* ----- Arrow buttons ----- */
 .testimonial__arrow {
   flex-shrink: 0;
   cursor: pointer;
@@ -1662,14 +1475,14 @@ img {
   width: 30px;
   height: 30px;
   position: relative;
-  top: -14px;        /* di chuyển lên xuống button trái */
+  top: -14px;        
 }
 
 .testimonial__arrow--right {
   width: 60px;
   height: 60px;
   position: relative;
-  top: 0px;        /* di chuyển lên xuống button phải */
+  top: 0px;        
 }
 
 .testimonial__arrow svg {
@@ -1678,7 +1491,6 @@ img {
   display: block;
 }
 
-/* ----- Content: 2 cột image + text ----- */
 .testimonial__content {
   display: flex;
   flex-direction: row;
@@ -1686,7 +1498,6 @@ img {
   gap: 60px;
 }
 
-/* ----- Cột trái: image stack ----- */
 .testimonial__images {
   position: relative;
   width: 260px;
@@ -1713,21 +1524,19 @@ img {
   left: 50px;
 }
 
-/* ----- Cột phải: text ----- */
 .testimonial__right {
   display: flex;
   flex-direction: column;
   align-items: flex-start;
   gap: 30px;
   max-width: 590px;
-  padding-left: 0px;            /* khoảng cách trái cột text so với image */
+  padding-left: 0px;            
   padding-right: 0px; 
-  top: -50px;         /* khoảng cách phải cột text */
+  top: -50px;         
   left: 50px;
   position: relative;
 }
 
-/* Icon quote */
 .testimonial__quote {
   width: 30px;
   height: 20px;
@@ -1739,20 +1548,18 @@ img {
   display: block;
 }
 
-/* Text review */
 .testimonial__text {
   font-family: "Nunito", sans-serif;
   font-size: 14px;
   font-weight: 400;
   color: #071C1F;
-  line-height: 1.8;             /* khoảng cách giữa các dòng text */
+  line-height: 1.8;             
   margin: 0;
   letter-spacing: 0px;   
   opacity: 0.8; 
-  width: 290px;       /* khoảng cách giữa các chữ cái */
+  width: 290px;       
 }
 
-/* 5 stars */
 .testimonial__stars {
   width: 144px;
   height: 23px;
@@ -1764,7 +1571,6 @@ img {
   display: block;
 }
 
-/* Tên người */
 .testimonial__name {
   font-family: "Nunito", sans-serif;
   font-size: 14px;
@@ -1775,7 +1581,6 @@ img {
   letter-spacing: 0px;
 }
 
-/* Chức danh */
 .testimonial__role {
   font-family: "Nunito", sans-serif;
   font-size: 11px;
@@ -1787,7 +1592,6 @@ img {
   gap:0px
 }
 
-/* ----- Mobile ----- */
 @media (max-width: 768px) {
   .testimonial {
     padding: 60px 15px;
@@ -1852,10 +1656,6 @@ img {
   }
 }
 
-/* ========================================
-   CTA - RENTING REAL ESTATE LANDING PAGE
-   Figma: 1440 x 650 (centered)
-   ======================================== */
 .cta-section {
   width: 100%;
   padding: 0px 0;
@@ -1868,7 +1668,6 @@ img {
   margin: 0 auto;
 }
 
-/* ----- Title ----- */
 .cta-section__title {
   font-family: "Nunito", sans-serif;
   font-size: 26px;
@@ -1881,7 +1680,6 @@ img {
   line-height: 1.2;
 }
 
-/* ----- 3 cards ----- */
 .cta-section__cards {
   display: flex;
   flex-direction: row;
@@ -1936,7 +1734,6 @@ img {
   opacity: 0.8;
 }
 
-/* ----- Subscribe bar ----- */
 .cta-section__subscribe {
   display: flex;
   flex-direction: row;
@@ -2000,7 +1797,6 @@ img {
   background-color: #E04A2F;
 }
 
-/* ----- Mobile ----- */
 @media (max-width: 768px) {
   .cta-section {
     padding: 60px 15px;
@@ -2046,10 +1842,6 @@ img {
   }
 }
 
-/* ========================================
-   BLOG HOUSY REAL ESTATE WEBSITE
-   Figma: 1170 x 824 (centered)
-   ======================================== */
 .blog {
   width: 100%;
   padding: 100px 0;
@@ -2064,7 +1856,6 @@ img {
   margin: 0 auto;
 }
 
-/* ----- Header ----- */
 .blog__header {
   text-align: center;
   margin-bottom: 60px;
@@ -2092,7 +1883,6 @@ img {
   letter-spacing: 0px;
 }
 
-/* ----- 3 cards ----- */
 .blog__cards {
   display: flex;
   flex-direction: row;
@@ -2101,7 +1891,6 @@ img {
   margin-bottom: 60px;
 }
 
-/* ----- Single card ----- */
 .blog__card {
   width: 340px;
   display: flex;
@@ -2109,11 +1898,11 @@ img {
   align-items: flex-start;
   gap: 20px;
   position: relative;
-  top: 0px;        /* di chuyển lên xuống card */
-  left: 0px;       /* di chuyển trái phải card */
+  top: 0px;        
+  left: 0px;       
   background-color: #FFFFFF;
   border: 1px solid transparent;
-  padding-bottom: 30px;    /* khoảng không dưới cùng */
+  padding-bottom: 30px;    
 }
 
 .blog__card:first-child {
@@ -2126,8 +1915,8 @@ img {
   background-color: #C4C4C4;
   border-radius: 0px;
   position: relative;
-  top: 0px;        /* di chuyển lên xuống ảnh */
-  left: 0px;       /* di chuyển trái phải ảnh */
+  top: 0px;        
+  left: 0px;       
 }
 
 .blog__card-body {
@@ -2158,8 +1947,8 @@ img {
   align-items: center;
   gap: 6px;
   position: relative;
-  top: 0px;        /* di chuyển lên xuống tag */
-  left: 0px;       /* di chuyển trái phải tag */
+  top: 0px;        
+  left: 0px;       
 }
 
 .blog__card-tag-text {
@@ -2170,8 +1959,8 @@ img {
   letter-spacing: 0px;
   line-height: 1;
   position: relative;
-  top: 0px;        /* di chuyển lên xuống text tag */
-  left: 0px;       /* di chuyển trái phải text tag */
+  top: 0px;        
+  left: 0px;       
 }
 
 .blog__card-desc {
@@ -2191,8 +1980,8 @@ img {
   align-items: center;
   gap: 8px;
   position: relative;
-  top: 0px;        /* di chuyển lên xuống meta */
-  left: 0px;       /* di chuyển trái phải meta */
+  top: 0px;        
+  left: 0px;       
 }
 
 .blog__card-meta-item {
@@ -2201,7 +1990,6 @@ img {
   align-items: center;
   gap: 6px;
 }
-
 
 .blog__card-meta-text {
   font-family: "Nunito", sans-serif;
@@ -2221,14 +2009,13 @@ img {
   line-height: 1;
 }
 
-/* ----- Read All button ----- */
 .blog__cta {
   display: flex;
   justify-content: center;
   align-items: center;
   width: 100%;
   position: relative;
-  top: 0px;        /* di chuyển lên xuống button */
+  top: 0px;        
 }
 
 .blog__btn {
@@ -2247,8 +2034,8 @@ img {
   letter-spacing: 0px;
   line-height: 1;
   position: relative;
-  top: 0px;        /* di chuyển lên xuống nút */
-  left: 0px;       /* di chuyển trái phải nút */
+  top: 0px;        
+  left: 0px;       
 }
 
 .blog__btn:hover {
@@ -2256,7 +2043,6 @@ img {
   color: #FFFFFF;
 }
 
-/* ----- Mobile ----- */
 @media (max-width: 768px) {
   .blog__inner {
     height: auto;
@@ -2296,10 +2082,6 @@ img {
   }
 }
 
-/* ========================================
-   CONTACT WITH US
-   Figma: 1168.49 x 801.31 (centered)
-   ======================================== */
 .contact {
   width: 100%;
   height: 900.31px;
@@ -2316,7 +2098,6 @@ img {
   flex-direction: column;
 }
 
-/* ----- Header centered ----- */
 .contact__header {
   display: flex;
   flex-direction: column;
@@ -2325,8 +2106,8 @@ img {
   padding: 60px 60px 40px;
   gap: 8px;
   position: relative;
-  top: 0px;       /* di chuyển lên xuống header */
-  left: 0px;      /* di chuyển trái phải header */
+  top: 0px;       
+  left: 0px;      
 }
 
 .contact__heading-main {
@@ -2350,7 +2131,6 @@ img {
   word-spacing: 1.5px;
 }
 
-/* ----- Body: left + right ----- */
 .contact__body {
   display: flex;
   flex-direction: row;
@@ -2361,7 +2141,6 @@ img {
   box-sizing: border-box;
 }
 
-/* ----- Left ----- */
 .contact__left {
   flex: 1;
   display: flex;
@@ -2418,7 +2197,6 @@ img {
   line-height: 1.4;
 }
 
-/* ----- Right ----- */
 .contact__right {
   flex: 1;
   display: flex;
@@ -2528,7 +2306,6 @@ img {
   background-color: #E04A2F;
 }
 
-/* ----- Decorative shapes ----- */
 .contact__shapes {
   position: absolute;
   bottom: -250px;
@@ -2548,7 +2325,6 @@ img {
   pointer-events: none;
 }
 
-/* ----- Mobile ----- */
 @media (max-width: 768px) {
   .contact__header {
     padding: 40px 20px 30px;
@@ -2579,10 +2355,6 @@ img {
   }
 }
 
-/* ========================================
-   FOOTER
-   Figma: 1920 x 502 (full background)
-   ======================================== */
 .footer {
   width: 100%;
   background-color: #171B2A;
@@ -2725,7 +2497,6 @@ img {
   display: block;
 }
 
-/* Footer Bottom (horizontal line + contact + copyright) */
 .footer__bottom {
   border-top: 1px solid rgba(255, 255, 255, 0.1);
   padding: 16px 0;
@@ -2765,7 +2536,6 @@ img {
   color: #6D7781;
 }
 
-/* Decorative bottom strip (height 20px, color #FF5A3C) */
 .footer::after {
   content: "";
   position: absolute;
@@ -2776,20 +2546,16 @@ img {
   background-color: #FF5A3C;
 }
 
-/* ========================================
-   RESPONSIVE - SMARTPHONE (max-width: 768px)
-   Mobile-first: các section giữ tỉ lệ, scale xuống
-   ======================================== */
 @media (max-width: 768px) {
 
-  /* Header Hero - Mobile: revert scale ve 1 de hien thi ro tren mobile */
+  
   :root {
     --scale: 1;
     --scale-group: 1;
     --scale-content: 1;
   }
 
-  /* Header Hero */
+  
   .header-hero {
     min-height: auto;
   }
@@ -2854,7 +2620,7 @@ img {
     position: relative;
   }
 
-  /* Image-box mobile: full width, height tu dong */
+  
   .header-hero__image-box {
     width: 100%;
     height: 280px;
@@ -2867,7 +2633,7 @@ img {
     height: 100%;
   }
 
-  /* Houses: 3 o nho, full width container */
+  
   .header-hero__houses {
     gap: 6px;
   }
@@ -2876,7 +2642,7 @@ img {
     border-radius: 8px;
   }
 
-  /* Hide childrend-shows trên mobile hoặc thu nhỏ */
+  
   .header-hero__childrend-shows {
     padding: 8px 10px;
     gap: 8px;
@@ -2891,7 +2657,7 @@ img {
     height: 22px;
   }
 
-  /* Hero info mobile: đặt dưới image-box, full width */
+  
   .header-hero__hero-info {
     position: static;
     width: 100%;
@@ -2925,7 +2691,7 @@ img {
     padding: 8px 16px;
   }
 
-  /* Graphics mobile: thanh slider ngang o duoi, an vector & shows chi tiet */
+  
   .header-hero__graphics {
     position: relative;
     width: 100%;
@@ -2959,7 +2725,7 @@ img {
     display: none;
   }
 
-  /* Commercial Real Estate */
+  
   .commercial-commercial {
     padding: 60px 15px;
   }
@@ -2978,7 +2744,7 @@ img {
     font-size: 14px;
   }
 
-  /* Contant Box mobile: xếp dọc thay vì ngang */
+  
   .commercial-commercial__contant-box {
     flex-direction: column;
     align-items: center;
@@ -3003,7 +2769,7 @@ img {
     font-size: 13px;
   }
 
-  /* Dream Living Space */
+  
   .dream-living {
     padding: 60px 15px;
   }
@@ -3012,7 +2778,7 @@ img {
     min-height: auto;
   }
 
-  /* Border tổng: xếp dọc trên mobile */
+  
   .dream-living__wrap {
     flex-direction: column;
     padding: 20px;
@@ -3043,7 +2809,7 @@ img {
     font-size: 24px;
   }
 
-  /* About Home */
+  
   .about-home {
     padding: 60px 15px;
   }
@@ -3052,7 +2818,7 @@ img {
     min-height: auto;
   }
 
-  /* Border tổng: xếp dọc trên mobile */
+  
   .about-home__wrap {
     flex-direction: column;
     padding: 20px;
@@ -3068,16 +2834,16 @@ img {
     max-width: 360px;
     height: 280px;
     margin: 0 auto;
-    /* giữ nguyên --rect-gap, --rect-size sẽ tự co theo height */
+    
   }
 
-  /* Services */
+  
   .services {
     padding: 60px 15px;
   }
 
   .services__box {
-    grid-template-columns: 1fr;        /* mobile: 1 cột */
+    grid-template-columns: 1fr;        
     gap: 20px;
   }
 
@@ -3090,7 +2856,7 @@ img {
     --icon-size: 50px;
   }
 
-  /* Property */
+  
   .property {
     padding: 60px 15px;
   }
@@ -3102,11 +2868,11 @@ img {
   }
 
   .showsfeature {
-    grid-template-columns: 1fr;       /* mobile: 1 cột */
+    grid-template-columns: 1fr;       
     --card-height: 320px;
   }
 
-  /* Unit 9A */
+  
   .unit-9a {
     padding: 60px 15px 100px;
   }
@@ -3129,7 +2895,7 @@ img {
     transform: translateX(-50%);
   }
 
-  /* Testimonial */
+  
   .testimonial {
     padding: 60px 15px;
   }
@@ -3138,7 +2904,7 @@ img {
     height: 550px;
   }
 
-  /* CTA */
+  
   .cta-section {
     padding: 60px 15px;
   }
@@ -3147,7 +2913,7 @@ img {
     height: 450px;
   }
 
-  /* Blog */
+  
   .blog {
     padding: 60px 15px;
   }
@@ -3156,7 +2922,7 @@ img {
     height: 600px;
   }
 
-  /* Contact */
+  
   .contact {
     padding: 60px 15px;
   }
@@ -3165,7 +2931,7 @@ img {
     height: 600px;
   }
 
-  /* Footer */
+  
   .footer__container {
     padding: 50px 15px 0;
   }
@@ -3205,13 +2971,9 @@ img {
   }
 }
 
-/* ========================================
-   RESPONSIVE - TABLET (max-width: 1024px)
-   Tablet-specific overrides on top of mobile base
-   ======================================== */
 @media (max-width: 1024px) {
 
-  /* Header Hero - Top */
+  
   .header-hero__top-inner {
     max-width: 100%;
     padding: 0 24px;
@@ -3221,7 +2983,7 @@ img {
     gap: 20px;
   }
 
-  /* Header Hero - Navbar */
+  
   .header-hero__navbar {
     max-width: 100%;
   }
@@ -3244,7 +3006,7 @@ img {
     padding: 8px 16px;
   }
 
-  /* Header Hero - Content */
+  
   .header-hero__content {
     height: 500px;
   }
@@ -3262,7 +3024,7 @@ img {
     right: 24px;
   }
 
-  /* About Home - adjust right column */
+  
   .about-home__right {
     width: 320px;
     height: 320px;
@@ -3278,13 +3040,13 @@ img {
     height: 155px;
   }
 
-  /* Services - 2 columns on tablet */
+  
   .services__box {
     grid-template-columns: repeat(2, 1fr);
     --box-width: 90%;
   }
 
-  /* Property - 2 columns */
+  
   .showsfeature {
     grid-template-columns: repeat(2, 1fr);
   }
@@ -3295,7 +3057,7 @@ img {
     margin: 0 auto;
   }
 
-  /* Footer - 3 columns */
+  
   .footer__top {
     grid-template-columns: 1fr 1fr 1fr;
     gap: 24px;
@@ -3311,26 +3073,22 @@ img {
 
 }
 
-/* ========================================
-   RESPONSIVE - MOBILE PHONE (max-width: 768px)
-   Core mobile fix - prevents horizontal overflow
-   ======================================== */
 @media (max-width: 768px) {
 
-  /* === ROOT RESET FOR MOBILE === */
+  
   :root {
     --scale: 1;
     --scale-group: 1;
     --scale-content: 1;
   }
 
-  /* === GLOBAL - PREVENT OVERFLOW === */
+  
   html, body {
     overflow-x: hidden;
     width: 100%;
   }
 
-  /* === HEADER HERO - TOPBAR === */
+  
   .header-hero__top {
     width: 100%;
     height: auto;
@@ -3369,7 +3127,7 @@ img {
     gap: 10px;
   }
 
-  /* === HEADER HERO - NAVBAR === */
+  
   .header-hero__navbar {
     width: 100%;
     max-width: 100%;
@@ -3390,7 +3148,7 @@ img {
     gap: 16px;
   }
 
-  /* Hamburger toggle button */
+  
   .header-hero__navbar-toggle {
     display: flex;
     flex-direction: column;
@@ -3428,7 +3186,7 @@ img {
     transform: translateY(-7px) rotate(-45deg);
   }
 
-  /* Nav overlay */
+  
   .header-hero__navbar-nav {
     position: fixed;
     top: 0;
@@ -3492,7 +3250,7 @@ img {
     margin-top: 16px;
   }
 
-  /* === HEADER HERO - CONTENT === */
+  
   .header-hero__content {
     height: auto;
     min-height: auto;
@@ -3503,7 +3261,7 @@ img {
     position: relative;
   }
 
-  /* Image-box: static flow, full width */
+  
   .header-hero__image-box {
     width: 100%;
     height: 200px;
@@ -3529,7 +3287,7 @@ img {
     height: 70%;
   }
 
-  /* Hero info: static, full width */
+  
   .header-hero__hero-info {
     position: static;
     width: 100%;
@@ -3575,7 +3333,7 @@ img {
     height: auto;
   }
 
-  /* Graphics: stacked layout */
+  
   .header-hero__graphics {
     position: static;
     width: 100%;
@@ -3624,7 +3382,7 @@ img {
     height: 24px;
   }
 
-  /* === COMMERCIAL REAL ESTATE === */
+  
   .commercial-commercial {
     padding: 60px 16px;
   }
@@ -3671,7 +3429,7 @@ img {
     font-size: 13px;
   }
 
-  /* === DREAM LIVING SPACE === */
+  
   .dream-living {
     padding: 60px 16px;
   }
@@ -3722,7 +3480,7 @@ img {
     font-size: 22px;
   }
 
-  /* === ABOUT HOME === */
+  
   .about-home {
     padding: 60px 16px;
   }
@@ -3764,7 +3522,7 @@ img {
     height: 115px;
   }
 
-  /* === SERVICES === */
+  
   .services {
     padding: 60px 16px;
   }
@@ -3793,7 +3551,7 @@ img {
     font-size: 24px;
   }
 
-  /* === PROPERTY === */
+  
   .property {
     padding: 60px 16px;
   }
@@ -3831,7 +3589,7 @@ img {
     --card-height: 280px;
   }
 
-  /* === UNIT 9A === */
+  
   .unit-9a {
     padding: 60px 16px 120px;
   }
@@ -3859,7 +3617,7 @@ img {
     margin: 20px auto 0;
   }
 
-  /* === TESTIMONIAL === */
+  
   .testimonial {
     padding: 60px 16px;
   }
@@ -3934,7 +3692,7 @@ img {
     top: auto;
   }
 
-  /* === CTA SECTION === */
+  
   .cta-section {
     padding: 60px 16px;
   }
@@ -3978,7 +3736,7 @@ img {
     max-width: 400px;
   }
 
-  /* === BLOG === */
+  
   .blog {
     padding: 60px 16px;
     height: auto;
@@ -4010,7 +3768,7 @@ img {
     max-width: 340px;
   }
 
-  /* === CONTACT === */
+  
   .contact {
     padding: 60px 16px;
     height: auto;
@@ -4069,7 +3827,7 @@ img {
     display: none;
   }
 
-  /* === FOOTER === */
+  
   .footer__container {
     padding: 50px 16px 0;
     height: auto;
@@ -4126,12 +3884,9 @@ img {
 
 }
 
-/* ========================================
-   RESPONSIVE - LARGE DESKTOP (min-width: 1440px)
-   ======================================== */
 @media (min-width: 1440px) {
 
-  /* Ensure max-width containers don't overflow */
+  
   .header-hero__top-inner {
     max-width: 1428px;
   }

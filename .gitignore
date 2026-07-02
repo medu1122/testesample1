@@ -1,9 +1,12 @@
 # Cursor rules - KHÔNG push lên git vì chứa config cá nhân
 .cursor/rules/
-.prompt.md
-.package-lock.json
-.package-lock.json.lock
-.
+
+# Design prompt - KHÔNG push lên git
+prompt.md
+
+# Dependencies
+node_modules/
+
 # Editor files
 .DS_Store
 *.swp
