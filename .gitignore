@@ -1,6 +1,9 @@
 # Cursor rules - KHÔNG push lên git vì chứa config cá nhân
 .cursor/rules/
-
+.prompt.md
+.package-lock.json
+.package-lock.json.lock
+.
 # Editor files
 .DS_Store
 *.swp
